@@ -1,7 +1,7 @@
 i'am kerikus, welcome my github.
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00FF00&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;GoLang+%7C+Python+%7C+C%23+%7C+Java+%7C+JS+%7C+Lua;Open+Source+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00FF00&center=true&vCenter=true&width=600&lines=WWWWW;GoLang+%7C+Python+%7C+C%23+%7C+Java+%7C+JS+%7C+Lua;Open+Source+Enthusiast" alt="Typing SVG" />
 </div>
 
 ---
@@ -19,9 +19,9 @@ i'am kerikus, welcome my github.
 
 ---
 
-## 🛠️ Технологический стек
+## 🛠️ ЯП которые я знаю
 
-### Языки программирования
+### список
 <div align="center">
   <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
@@ -42,14 +42,11 @@ i'am kerikus, welcome my github.
   <a href="https://t.me/krkshs">
     <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
   </a>
-  <a href="mailto:your-email@example.com">
+  <a href="mailto:kerikush8@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://discord.com/users/krkshs">
+  <a href="https://discord.com/users/kerikush_">
     <img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
-  </a>
-  <a href="https://linkedin.com/in/krkshs">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </div>
 
